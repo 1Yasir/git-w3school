@@ -9,4 +9,10 @@ mybutton2.addEventListener('click', () => {
     document.body.style.backgroundColor = 'blue';
 });
 
-// my name is yasir mehmood
+function sum(a,b){
+    return a + b;
+}
+
+let rsult = sum(1,2);
+
+console.log(rsult);
