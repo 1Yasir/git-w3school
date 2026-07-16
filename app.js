@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 function isPrime(num) {
   if (num < 0) num = -num;
 
@@ -17,3 +18,10 @@ if(result){
 }else{
     console.log("number is comoposit");
 }
+=======
+const myButton = document.getElementById('myButton');
+
+myButton.addEventListener('click', () => {
+    document.body.style.backgroundColor = 'red';
+});
+>>>>>>> bfddbe71b06fccaf6eabacbe01320fb24ce7f3c4
